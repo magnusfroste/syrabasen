@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Syrabasen">
+<rect width="64" height="64" rx="14" fill="#2B6E8C"/>
+<rect x="22" y="12" width="19" height="40" rx="5" fill="#FBF7EF"/>
+<path d="M22 17a5 5 0 0 1 5-5h9a5 5 0 0 1 5 5v5H22z" fill="#C0392B"/>
+<rect x="22" y="24" width="19" height="14" fill="#7FB069"/>
+<path d="M22 46v-8h19v8a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5z" fill="#7FB6CF"/>
+<circle cx="50" cy="24" r="4" fill="#FBF7EF"/>
+<path d="M46 24q4-8 8 0z" fill="#FBF7EF"/>
+</svg>
