@@ -65,6 +65,12 @@ h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
 
 #svarText{min-height:1.4em;font-size:1.05rem;line-height:1.35;margin:0;font-weight:600}
 #svarText.ratt{color:#1a8a44}
+.nastarad{display:flex;justify-content:center;margin:0}
+/* med Nästa under förklaringen får planen rulla hellre än att texten trycks ihop under knappen */
+#spel{overflow-y:auto}
+#svarText,.nastarad{flex-shrink:0}
+.nastarad[hidden]{display:none}
+#nasta{min-height:56px;min-width:180px;font-size:1.25rem;font-weight:700;background:var(--accent);color:#fff;border:0;border-radius:14px;padding:10px 28px}
 
 /* ---------- slutruta ---------- */
 #ruta{position:fixed;inset:0;background:var(--papper);display:grid;place-items:center;z-index:60;padding:20px}
